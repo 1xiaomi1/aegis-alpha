@@ -1,0 +1,1 @@
+"""Aegis Alpha - Pydantic schemas"""
